@@ -1,0 +1,1 @@
+vless://b8c86f75-2c74-45e8-9232-0d7188a91cb8@fr1.switched.cloud:22311?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.microsoft.com&fp=chrome&pbk=yHwgvnOzPl7ycGtUqcFoJwVx4BlaDMDgKqppZBKxdRA&sid=15db0671f30118a3&type=tcp#法国-Paris
