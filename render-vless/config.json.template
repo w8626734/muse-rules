@@ -1,0 +1,40 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "vless",
+      "tag": "vless-in",
+      "listen": "0.0.0.0",
+      "listen_port": __PORT__,
+      "users": [
+        {
+          "uuid": "__VLESS_UUID__",
+          "flow": ""
+        }
+      ],
+      "transport": {
+        "type": "ws",
+        "path": "/ws"
+      }
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "anytls",
+      "tag": "anytls-out",
+      "server": "__ANYTLS_SERVER__",
+      "server_port": __ANYTLS_PORT__,
+      "password": "__ANYTLS_PASSWORD__",
+      "tls": {
+        "enabled": true,
+        "server_name": "__ANYTLS_SNI__",
+        "insecure": true
+      }
+    }
+  ],
+  "route": {
+    "final": "anytls-out"
+  }
+}
